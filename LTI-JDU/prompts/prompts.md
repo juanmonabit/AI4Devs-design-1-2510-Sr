@@ -281,3 +281,181 @@ Formato:
 ## P5
 
 Dame un diagrama C4 para el caso de uso mas relevante
+
+---
+
+# PROMPTS - USER STORIES, BACKLOG Y TICKETS
+
+## P6 - Generación de User Stories
+
+```
+Con base en el PRD del sistema ATS (LTI-JDU.md), vamos a crear 6 user stories, 
+dos por cada caso de uso definido en los PRD para los 3 primeros:
+
+UC01 – Crear y configurar vacante. -> 2 user stories
+UC02 – Publicar vacante y recibir candidatos -> 2 user stories
+UC03 – Registrar/actualizar perfil de candidato -> 2 user stories
+
+El user story debe tener esta estructura:
+
+Título de la Historia de Usuario (user story): 
+
+Como [rol del usuario],
+quiero [acción que desea realizar el usuario],
+para que [beneficio que espera obtener el usuario].
+
+Criterios de Aceptación:
+[Detalle específico de funcionalidad]
+[Detalle específico de funcionalidad]
+[Detalle específico de funcionalidad]
+```
+
+**Resultado:** Se generaron 6 User Stories bien estructuradas con formato estándar, cada una con 5-6 criterios de aceptación específicos y medibles.
+
+**Por qué fue efectivo:** 
+- Proporcionó estructura clara y plantilla exacta a seguir
+- Especificó número exacto de outputs esperados
+- Hizo referencia al documento PRD como contexto
+- Definió claramente los roles involucrados (Recruiter, Candidato, Hiring Manager)
+
+---
+
+## P7 - Creación del Backlog de Producto
+
+```
+Vamos a crear el backlog de producto a partir de las User Stories. 
+Crea una tabla con el backlog y ordena basado en una prioridad (1,2,3...).
+
+La metodología para priorizar será simple: MoSCoW (Must, Should, Could, Won't)
+
+Must: Imprescindible para el MVP
+Should: Muy deseable, pero puede esperar una iteración
+Could: Valor agregado, bajo impacto si se retrasa
+Won't (now): No se hará en este ciclo. (Algo avanzado y complejo)
+```
+
+**Resultado:** Se generó un backlog priorizado con 22 items, distribuidos según MoSCoW, con justificación para cada priorización.
+
+**Por qué fue efectivo:**
+- Definió metodología de priorización específica (MoSCoW)
+- Explicó claramente cada categoría
+- Solicitó formato tabla para visualización clara
+- Permitió desglose granular de User Stories en Product Backlog Items
+
+**Mejoras aplicadas:**
+- Se agregó tabla de resumen con distribución porcentual
+- Se incluyó scope del MVP claramente definido
+- Se añadió justificación para cada priorización
+
+---
+
+## P8 - Generación de Tickets de Trabajo
+
+```
+Vamos a crear los tickets de trabajo (3) para el US-001.
+
+Cada ticket debe tener:
+
+- título
+- descripción detallada de lo que implica
+- criterio de aceptación 
+- el tipo de ticket (feature, bug, tarea técnica, mejora)
+- etiquetas: front, backend, bd, cloud it, etc
+- estimación horas: estima el esfuerzo basado en la complejidad técnica y 
+  esfuerzo técnico que se requiere. usa poker fibonacci y crea una simulación 
+  para 4 participantes (A=Front, B=Backend, C=QA, D=Product), muestra la 
+  calificación de cada uno, define el consenso final, y traduce a puntos 
+  (1 punto = 2 horas), mostrar estos datos en columnas. Agrega también una 
+  columna "estimación IA en horas", el cual estima con AI basado en la 
+  lectura de la descripción de la tarea.
+
+Resultado final tabla: 
+título, descripción, criterioAceptacion, tipoticket, tag, Ptos A, Ptos B, 
+Ptos C, Ptos D, Consenso, Puntos final, Horas final, Horas IA
+```
+
+**Resultado:** Se generaron 3 tickets técnicos detallados con simulación completa de Planning Poker y comparativa con estimación IA.
+
+**Por qué fue efectivo:**
+- Especificó número exacto de tickets a generar
+- Listó todos los campos requeridos de forma explícita
+- Incluyó metodología de estimación específica (Fibonacci, Planning Poker)
+- Solicitó simulación con roles específicos (Front, Back, QA, Product)
+- Pidió formato tabla preciso con columnas específicas
+- Añadió comparativa con estimación IA para análisis
+
+**Elementos destacados:**
+- Simulación realista de Planning Poker con diferentes perspectivas por rol
+- Consenso después de discusión (reflejando realidad de Planning)
+- Comparativa PP vs IA mostró que equipo es 15% más conservador
+- Diagrama de dependencias entre tickets (Mermaid)
+
+---
+
+## P9 - Consolidación de Estimaciones
+
+```
+Consolida la estimación de los tickets creados previamente en la sección 
+4. Estimación de Esfuerzo
+```
+
+**Resultado:** Análisis exhaustivo de 10 subsecciones consolidando todas las estimaciones con métricas, análisis de riesgo y recomendaciones.
+
+**Por qué fue efectivo:**
+- Prompt simple pero con contexto implícito claro (consolidar lo anterior)
+- Permitió creatividad en la generación de análisis profundo
+- La IA infirió necesidad de análisis cuantitativo y cualitativo
+
+**Secciones generadas:**
+1. Consolidado de estimaciones (tabla resumen)
+2. Análisis por participante (insights de votaciones)
+3. Distribución de esfuerzo (Backend vs Frontend)
+4. Comparativa Planning Poker vs IA
+5. Velocidad y capacidad del equipo (cálculo de sprint)
+6. Cronograma estimado (Gantt simplificado)
+7. Factores de riesgo (con contingencia)
+8. Métricas de seguimiento propuestas
+9. Resumen ejecutivo
+10. Lecciones aprendidas para siguientes User Stories
+
+---
+
+## CONCLUSIONES DE LOS PROMPTS
+
+### Prompts más efectivos:
+
+1. **P6 (User Stories)**: 
+   - ✅ Estructura clara y replicable
+   - ✅ Especificación precisa de formato
+   - ✅ Número concreto de outputs
+
+2. **P8 (Tickets de Trabajo)**:
+   - ✅ Lista exhaustiva de campos requeridos
+   - ✅ Metodología específica (Planning Poker + Fibonacci)
+   - ✅ Simulación con roles definidos
+   - ✅ Formato tabla con columnas explícitas
+
+### Factores de éxito identificados:
+
+1. **Especificidad**: Cuanto más específico el prompt, mejor el resultado
+2. **Estructura**: Plantillas y formatos claros mejoran consistencia
+3. **Contexto**: Referencias a documentos previos (PRD) mantiene coherencia
+4. **Metodología**: Nombrar metodologías específicas (MoSCoW, Planning Poker) da marco profesional
+5. **Outputs esperados**: Definir exactamente qué se espera (tablas, número de items)
+
+### Mejoras aplicadas durante ejecución:
+
+- Agregué tablas de resumen y porcentajes
+- Incluí diagramas Mermaid para visualización
+- Añadí análisis comparativos (PP vs IA)
+- Generé recomendaciones prácticas
+- Creé secciones de lecciones aprendidas
+
+### Recomendaciones para futuros prompts:
+
+1. **Ser explícito sobre formato de salida** (tabla, lista, diagrama)
+2. **Especificar número de items/secciones** esperados
+3. **Referenciar documentos previos** para mantener coherencia
+4. **Nombrar metodologías estándar** de la industria
+5. **Pedir comparativas y análisis** cuando sea relevante
+6. **Incluir ejemplos** de formato esperado si es complejo
